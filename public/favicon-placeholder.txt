@@ -1,0 +1,14 @@
+Note: You can add your own favicon.ico to the /app directory later.
+
+For now, the website will use Next.js default favicon.
+
+To add a custom favicon:
+1. Create or download a favicon.ico file (16x16 or 32x32 pixels)
+2. Place it in the /app directory as "favicon.ico"
+3. Next.js will automatically use it
+
+Online favicon generators:
+- https://favicon.io/
+- https://realfavicongenerator.net/
+- https://www.canva.com/
+
